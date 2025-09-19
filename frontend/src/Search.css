@@ -1,0 +1,77 @@
+/* page base */
+.search-page {
+  min-height: 100vh;
+  background: #f5f7f5;
+  font-family: "Noto Sans Thai", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+/* topbar */
+.search-top {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 18px; background: #fff; border-bottom: 1px solid #e6e6e6;
+}
+.brand-mini { display: flex; align-items: center; gap: 6px; }
+.logoBox {
+  width: 26px; height: 26px; border-radius: 6px; display: grid; place-items: center;
+  background: #2f7a3e; color: #fff; font-weight: 700;
+}
+.brandText { color: #2f7a3e; font-weight: 700; }
+.pill-group { display: flex; align-items: center; gap: 8px; }
+.pill { padding: 6px 12px; border: 1px solid #ddd; border-radius: 999px; background: #fff; font-size: 13px; }
+.avatar { margin-left: 8px; }
+
+/* body */
+.search-body {
+  max-width: 960px; margin: 18px auto 48px; padding: 0 16px;
+}
+.search-form { display: grid; gap: 18px; }
+
+/* searchbar */
+.searchbar {
+  background: #fff; border: 1px solid #dfe3df; border-radius: 999px;
+  display: grid; grid-template-columns: 36px 1fr 44px 110px; gap: 8px; align-items: center;
+  padding: 6px 8px;
+}
+.icon-left { text-align: center; }
+.search-input {
+  border: none; outline: none; font-size: 15px; background: transparent; padding: 8px 0;
+}
+.image-btn {
+  border: none; background: #eef3ee; border-radius: 10px; height: 36px; cursor: pointer;
+}
+.btn-primary {
+  height: 36px; border-radius: 999px; border: none; background: #2f7a3e; color: #fff; font-weight: 700; cursor: pointer;
+}
+
+/* section blocks */
+.section { background: transparent; }
+.section-title { font-weight: 700; color: #2b2b2b; margin-bottom: 8px; }
+.radio-row { display: flex; gap: 18px; flex-wrap: wrap; }
+.radio, .check { display: flex; align-items: center; gap: 8px; color: #2b2b2b; }
+
+/* range */
+.range { width: 100%; }
+.price-label { color: #2f7a3e; font-weight: 700; margin-top: 6px; }
+
+/* time input with icon */
+.time-input {
+  position: relative; background: #f6f6f6; border: 1px solid #dfdfdf; border-radius: 8px; padding: 6px;
+}
+.time-input input {
+  width: 100%; border: none; background: transparent; outline: none; font-size: 15px; padding: 8px 34px 8px 8px;
+}
+.time-input .right-icon {
+  position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+}
+
+/* call-to-action */
+.btn-cta {
+  width: fit-content; padding: 12px 18px; border: none; border-radius: 10px;
+  background: #2f7a3e; color: #fff; font-weight: 700; cursor: pointer;
+}
+
+/* responsive */
+@media (max-width: 720px) {
+  .searchbar { grid-template-columns: 36px 1fr 44px; }
+  .btn-primary { grid-column: 1 / -1; width: 100%; }
+}

@@ -1,0 +1,206 @@
+/* Reset & root */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+body {
+  margin: 0;
+  background: #f7f7f7;
+  overflow-x: hidden;
+}
+* { box-sizing: border-box; }
+
+:root {
+  --green: #2f7a3e;
+  --bg: #f7f7f7;
+  --text: #222;
+}
+
+/* App wrapper */
+.app {
+  min-height: 100%;
+  width: 100%;
+  font-family: "Noto Sans Thai", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Container: เต็มกว้างจริงๆ */
+.container {
+  width: 100%;
+  max-width: 100%;
+  margin-inline: 0;
+  padding-inline: 16px;
+}
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+}
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 10px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.logoBox {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  background: var(--green);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 16px;
+}
+.brandText {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--green);
+}
+.nav {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.navItem {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid #d6d6d6;
+  color: #333;
+  background: #fff;
+}
+.navItem.active {
+  border-color: var(--green);
+  color: var(--green);
+  background: #e9f5ec;
+}
+
+/* Main */
+.main {
+  width: 100%;
+  margin-top: 18px;
+  margin-bottom: 48px;
+}
+.title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #6b6b6b;
+  margin-bottom: 18px;
+}
+
+/* Filter */
+.filterRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.filterLabel {
+  font-size: 14px;
+  color: #4b4b4b;
+}
+.select {
+  border: 1px solid #cfcfcf;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 14px;
+  width: 180px;
+}
+
+/* Card */
+.card {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 18px;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02);
+}
+.cardLeft {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.freeShip {
+  color: var(--green);
+  font-weight: 700;
+}
+.ctaBtn {
+  margin-top: 6px;
+  background: var(--green);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  width: 160px;
+}
+.cardRight {
+  background: #efefef;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  place-items: center;
+  padding: 12px;
+}
+.badge3d {
+  font-weight: 800;
+  font-size: 14px;
+  border: 2px solid var(--green);
+  color: var(--green);
+  border-radius: 6px;
+  padding: 4px 10px;
+  background: #fff;
+}
+.modelNote {
+  color: #6b6b6b;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Rows */
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.rowIcon {
+  font-size: 18px;
+}
+.rowStrong {
+  font-size: 16px;
+  color: #1c1c1c;
+}
+.rowText {
+  font-size: 15px;
+  color: #4a4a4a;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .nav { display: none; }
+  .card { grid-template-columns: 1fr; }
+  .select { width: 160px; }
+}
+

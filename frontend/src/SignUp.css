@@ -1,0 +1,98 @@
+/* ให้เต็มหน้าจอ พื้นหลังขาว */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #ffffff;   /* ✅ พื้นหลังขาว */
+  font-family: "Noto Sans Thai", sans-serif;
+}
+
+/* Wrapper */
+.signup-full {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;   /* ✅ พื้นหลังขาว */
+}
+
+/* กล่องฟอร์ม */
+.signup-box {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* ไอคอน + หัวข้อ */
+.signup-icon {
+  font-size: 60px;
+  color: #2f7a3e;
+}
+.signup-title {
+  margin-top: 8px;
+  margin-bottom: 24px;
+  font-size: 24px;
+  color: #2f7a3e;
+  font-weight: 700;
+}
+
+/* ฟอร์ม */
+.signup-form {
+  display: grid;
+  gap: 16px;
+}
+.form-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: #f9f9f9;
+}
+.form-icon {
+  margin-right: 10px;
+  font-size: 18px;
+}
+.form-group input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 14px;
+  background: transparent;
+}
+
+/* ปุ่ม */
+.btn-signup {
+  background: #2f7a3e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-signup:hover {
+  background: #256530;
+}
+
+/* ข้อความล่าง */
+.login-text {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #555;
+}
+.login-text a {
+  color: #2f7a3e;
+  font-weight: 600;
+  text-decoration: none;
+}
